@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>probably_life_shelf_life</ID>
+  <Name>食物保质期</Name>
+  <Author>Probably Life</Author>
+  <ModVersion>0.1.1</ModVersion>
+  <Description>食品饮料的逐日保质期、标签机与冷藏冷冻。测试版本，先备份存档。</Description>
+  <GameVersions><Version>1.0.0</Version></GameVersions>
+  <Prerequisites />
+  <Assemblies><Assembly>ProbablyLife.ShelfLife.dll</Assembly></Assemblies>
+  <Capabilities />
+</Manifest>

@@ -1,0 +1,14 @@
+工作区文档迁移索引（2026-12-02，Asia/Shanghai）
+
+维护入口现为工作区根目录 docs/README.md；本文件仅保留旧路径兼容，不再维护规则副本。
+- docs/DESIGN.md：已确认规则、数值、边界和升级行为。
+- docs/ARCHITECTURE.md：目录、原生 API、便携工具链、来源基线与打包流程。
+- docs/PROGRESS.md：验证结果、版本进度与待游戏内实测清单。
+- docs/INSTALL.md：随包发布的完整安装、规则摘要及存档回退说明。
+- docs/ART_STYLE.md、docs/ASSETS.md：资源规范和台账。
+- docs/research/README.md：本地研究证据索引。
+
+统一验证入口：.\tools\验证全部.ps1
+原环境及构建入口继续保留，不自动部署或启动游戏。
+改前原文及完整自有源码/脚本快照：历史记录备份\20261202-231023_目录与Agent初始化\改前文件\。
+工作区外保持只读；部署、dev.txt、游戏启动及真实存档修改仍需用户另行明确确认。

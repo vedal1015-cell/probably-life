@@ -1,0 +1,9 @@
+$env:DOTNET_ROOT = Join-Path $PSScriptRoot '工具\dotnet'
+$env:DOTNET_CLI_HOME = Join-Path $PSScriptRoot '工具\dotnet-home'
+$env:NUGET_PACKAGES = Join-Path $PSScriptRoot '工具\nuget-packages'
+$env:DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'
+$env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
+$env:DOTNET_NOLOGO = '1'
+$env:DOTNET_ADD_GLOBAL_TOOLS_TO_PATH = '0'
+$env:DOTNET_ROLL_FORWARD = 'LatestMajor'
+$env:PATH = "$env:DOTNET_ROOT;$env:PATH"

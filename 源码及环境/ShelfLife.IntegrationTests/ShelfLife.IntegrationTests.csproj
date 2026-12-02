@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestoreIgnoreFailedSources>true</RestoreIgnoreFailedSources>
+    <Description>Offline API-stub contract tests. This is not a real-game integration run.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\ShelfLife\Core\*.cs" Link="Production\Core\%(Filename)%(Extension)" />
+    <Compile Include="..\ShelfLife\FoodProfiles.cs" Link="Production\FoodProfiles.cs" />
+    <Compile Include="..\ShelfLife\GameFeatures.cs" Link="Production\GameFeatures.cs" />
+    <Compile Include="..\ShelfLife\StorageAdapter.cs" Link="Production\StorageAdapter.cs" />
+    <Compile Include="..\ShelfLife\ShelfLifeRuntime.cs" Link="Production\ShelfLifeRuntime.cs" />
+  </ItemGroup>
+</Project>

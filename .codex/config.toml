@@ -1,0 +1,6 @@
+# 项目级配置；只定义必要的协作设置，继承主会话模型与受管权限。
+# 四个专职角色按任务轮转；当前会话总计四个运行槽位，不承诺五路并发。
+# 本上限只计算子 Agent，不含主控；实际可用数量仍由运行时决定。
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
